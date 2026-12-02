@@ -15,10 +15,10 @@
 
 Name:		trinity-%{tde_pkg}
 Version:	14.1.6
-Release:	1
+Release:	2
 Summary:	Trinity Frontend to lm_sensors
 Group:		Applications/System
-URL:		http://ksensors.sourceforge.net/
+URL:		https://ksensors.sourceforge.net/
 
 License:	GPLv2+
 
